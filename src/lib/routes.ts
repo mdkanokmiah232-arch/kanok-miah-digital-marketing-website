@@ -311,15 +311,6 @@ export const routes: Route[] = [
   // Phase 3 — Case Studies (individual)
   // =========================================================================
   {
-    path: '/case-studies/locksmith-dundee/',
-    title: 'Locksmith Dundee Local SEO Case Study | Kanok Miah',
-    h1: 'Locksmith Dundee — Local SEO case study',
-    description: 'How we achieved +320% organic traffic and #1 local map pack for Locksmith Dundee.',
-    phase: 3,
-    parent: '/case-studies/',
-    schemaType: 'Article',
-  },
-  {
     path: '/case-studies/landlord-certificates/',
     title: 'Landlord Certificates B2B Lead Gen Case Study | Kanok Miah',
     h1: 'Landlord Certificates — B2B lead gen case study',

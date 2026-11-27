@@ -63,7 +63,6 @@ const faqs = [
 ];
 
 const caseStudies = [
-  { client: 'Locksmith Dundee', market: 'UK / Local SEO', type: '+320% Organic Traffic', slug: 'locksmith-dundee' },
   { client: 'SMMSun', market: 'Global / SaaS SEO', type: '+520% Organic Traffic', slug: 'smmsun' },
   { client: 'Stealth Windshield', market: 'US / E-commerce', type: '+285% Organic Sales', slug: 'stealth-windshield' },
 ];

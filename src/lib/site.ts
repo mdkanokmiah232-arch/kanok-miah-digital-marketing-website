@@ -83,13 +83,6 @@ export const PAYMENT_METHODS = [
 
 export const CASE_STUDIES = [
   {
-    slug: 'locksmith-dundee',
-    client: 'Locksmith Dundee',
-    type: 'Local SEO',
-    market: 'UK',
-    metrics: { traffic: '+320% organic traffic', rank: '#1 local map pack' },
-  },
-  {
     slug: 'landlord-certificates',
     client: 'Landlord Certificates',
     type: 'B2B lead gen',
